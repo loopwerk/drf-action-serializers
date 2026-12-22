@@ -58,7 +58,7 @@ module-name = "drf_action_serializers"
 module-root = ""
 
 [tool.uv]
-package = true
+exclude-newer = "3 days"
 
 [tool.ruff]
 line-length = 120
